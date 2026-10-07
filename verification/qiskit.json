@@ -1,0 +1,130 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "state": "zero",
+      "error": null,
+      "fidelity": 1.0,
+      "syndromes": {
+        "00": 128
+      }
+    },
+    {
+      "state": "zero",
+      "error": [
+        "X",
+        0
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "01": 128
+      }
+    },
+    {
+      "state": "zero",
+      "error": [
+        "X",
+        1
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "11": 128
+      }
+    },
+    {
+      "state": "zero",
+      "error": [
+        "X",
+        2
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "10": 128
+      }
+    },
+    {
+      "state": "one",
+      "error": null,
+      "fidelity": 1.0,
+      "syndromes": {
+        "00": 128
+      }
+    },
+    {
+      "state": "one",
+      "error": [
+        "X",
+        0
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "01": 128
+      }
+    },
+    {
+      "state": "one",
+      "error": [
+        "X",
+        1
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "11": 128
+      }
+    },
+    {
+      "state": "one",
+      "error": [
+        "X",
+        2
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "10": 128
+      }
+    },
+    {
+      "state": "plus",
+      "error": null,
+      "fidelity": 1.0,
+      "syndromes": {
+        "00": 128
+      }
+    },
+    {
+      "state": "plus",
+      "error": [
+        "X",
+        0
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "01": 128
+      }
+    },
+    {
+      "state": "plus",
+      "error": [
+        "X",
+        1
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "11": 128
+      }
+    },
+    {
+      "state": "plus",
+      "error": [
+        "X",
+        2
+      ],
+      "fidelity": 1.0,
+      "syndromes": {
+        "10": 128
+      }
+    }
+  ],
+  "phase_error_fidelity": 0.0,
+  "scope": "Three-qubit repetition code corrects one X error; it does not correct Z errors."
+}

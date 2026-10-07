@@ -1,0 +1,7042 @@
+[
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 255,
+    "ler": 0.007781982421875,
+    "ci": [
+      0.006886552763858522,
+      0.008792810217073253
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 224,
+    "ler": 0.0068359375,
+    "ci": [
+      0.005999772945991098,
+      0.007787721986853933
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1411,
+    "ler": 0.043060302734375,
+    "ci": [
+      0.04091542235284183,
+      0.0453123104212602
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1309,
+    "ler": 0.039947509765625,
+    "ci": [
+      0.037880449282609925,
+      0.0421224273332712
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1319,
+    "ler": 0.040252685546875,
+    "ci": [
+      0.03817784746345386,
+      0.04243530916793911
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1343,
+    "ler": 0.040985107421875,
+    "ci": [
+      0.03889173772372007,
+      0.043186090944901355
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1318,
+    "ler": 0.04022216796875,
+    "ci": [
+      0.038148106147063474,
+      0.04240402248277832
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1312,
+    "ler": 0.0400390625,
+    "ci": [
+      0.03796966523316925,
+      0.04221629538736543
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1307,
+    "ler": 0.039886474609375,
+    "ci": [
+      0.037820973657983044,
+      0.042059846954795706
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1309,
+    "ler": 0.039947509765625,
+    "ci": [
+      0.037880449282609925,
+      0.0421224273332712
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1309,
+    "ler": 0.039947509765625,
+    "ci": [
+      0.037880449282609925,
+      0.0421224273332712
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1315,
+    "ler": 0.040130615234375,
+    "ci": [
+      0.03805888419127036,
+      0.04231016043391787
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1294,
+    "ler": 0.03948974609375,
+    "ci": [
+      0.03743441499163093,
+      0.04165304160098242
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1432,
+    "ler": 0.043701171875,
+    "ci": [
+      0.041540669760048714,
+      0.04596865104662821
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1341,
+    "ler": 0.040924072265625,
+    "ci": [
+      0.03883223969275578,
+      0.04312353297276327
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1356,
+    "ler": 0.0413818359375,
+    "ci": [
+      0.03927850630975921,
+      0.04359268637902762
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1379,
+    "ler": 0.042083740234375,
+    "ci": [
+      0.03996292068534885,
+      0.04431191603911524
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1369,
+    "ler": 0.041778564453125,
+    "ci": [
+      0.039665328760658834,
+      0.04399922794829341
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1345,
+    "ler": 0.041046142578125,
+    "ci": [
+      0.038951237047298165,
+      0.043248647624425623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1340,
+    "ler": 0.0408935546875,
+    "ci": [
+      0.03880249116286814,
+      0.043092253501099735
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1341,
+    "ler": 0.040924072265625,
+    "ci": [
+      0.03883223969275578,
+      0.04312353297276327
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1346,
+    "ler": 0.04107666015625,
+    "ci": [
+      0.03898098719295547,
+      0.04327992548031951
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1349,
+    "ler": 0.041168212890625,
+    "ci": [
+      0.039070239561278364,
+      0.043373757116650175
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1334,
+    "ler": 0.04071044921875,
+    "ci": [
+      0.038624006803757244,
+      0.04290456985090352
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 838,
+    "ler": 0.02557373046875,
+    "ci": [
+      0.023919301179500765,
+      0.02733938670577206
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 767,
+    "ler": 0.023406982421875,
+    "ci": [
+      0.021824947735761227,
+      0.025100752039377436
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 763,
+    "ler": 0.023284912109375,
+    "ci": [
+      0.02170706079940762,
+      0.024974526969526307
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 761,
+    "ler": 0.023223876953125,
+    "ci": [
+      0.02164812172732714,
+      0.024911410038504413
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 763,
+    "ler": 0.023284912109375,
+    "ci": [
+      0.02170706079940762,
+      0.024974526969526307
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 762,
+    "ler": 0.02325439453125,
+    "ci": [
+      0.021677590895855265,
+      0.024942968871527475
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 758,
+    "ler": 0.02313232421875,
+    "ci": [
+      0.02155971864604062,
+      0.024816729115137378
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 767,
+    "ler": 0.023406982421875,
+    "ci": [
+      0.021824947735761227,
+      0.025100752039377436
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 767,
+    "ler": 0.023406982421875,
+    "ci": [
+      0.021824947735761227,
+      0.025100752039377436
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 767,
+    "ler": 0.023406982421875,
+    "ci": [
+      0.021824947735761227,
+      0.025100752039377436
+    ],
+    "resets": 2
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 750,
+    "ler": 0.02288818359375,
+    "ci": [
+      0.02132400979254973,
+      0.02456421395621879
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 769,
+    "ler": 0.023468017578125,
+    "ci": [
+      0.021883895577683363,
+      0.025163860200557674
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 710,
+    "ler": 0.02166748046875,
+    "ci": [
+      0.020146203291871587,
+      0.023300900394849517
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 695,
+    "ler": 0.021209716796875,
+    "ci": [
+      0.019704856555369417,
+      0.022826827108083904
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 685,
+    "ler": 0.020904541015625,
+    "ci": [
+      0.01941073016941057,
+      0.022510673478530897
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 693,
+    "ler": 0.021148681640625,
+    "ci": [
+      0.01964602449259995,
+      0.022763603167751004
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 703,
+    "ler": 0.021453857421875,
+    "ci": [
+      0.019940218307173282,
+      0.023079689368689524
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 700,
+    "ler": 0.0213623046875,
+    "ci": [
+      0.019851951399591963,
+      0.022984872271617288
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 710,
+    "ler": 0.02166748046875,
+    "ci": [
+      0.020146203291871587,
+      0.023300900394849517
+    ],
+    "resets": 4
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 701,
+    "ler": 0.021392822265625,
+    "ci": [
+      0.01988137287218561,
+      0.02301647880057482
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 688,
+    "ler": 0.02099609375,
+    "ci": [
+      0.01949895914755916,
+      0.022605528505035864
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 679,
+    "ler": 0.020721435546875,
+    "ci": [
+      0.019234295458689238,
+      0.02232094017994512
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1388,
+    "ler": 0.0423583984375,
+    "ci": [
+      0.04023078002835342,
+      0.04459330871007134
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1334,
+    "ler": 0.04071044921875,
+    "ci": [
+      0.038624006803757244,
+      0.04290456985090352
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1451,
+    "ler": 0.044281005859375,
+    "ci": [
+      0.042106481889163425,
+      0.04656237094698601
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1576,
+    "ler": 0.048095703125,
+    "ci": [
+      0.04583144757658478,
+      0.05046590545346283
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1467,
+    "ler": 0.044769287109375,
+    "ci": [
+      0.04258303633913571,
+      0.047062264521832695
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1385,
+    "ler": 0.042266845703125,
+    "ci": [
+      0.040141490795035095,
+      0.04449951393873611
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1323,
+    "ler": 0.040374755859375,
+    "ci": [
+      0.03829681604167985,
+      0.04256045259591787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1334,
+    "ler": 0.04071044921875,
+    "ci": [
+      0.038624006803757244,
+      0.04290456985090352
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1342,
+    "ler": 0.04095458984375,
+    "ci": [
+      0.03886198854648849,
+      0.04315481212058174
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1352,
+    "ler": 0.041259765625,
+    "ci": [
+      0.03915949481944403,
+      0.043467585863138064
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1302,
+    "ler": 0.03973388671875,
+    "ci": [
+      0.0376722904830504,
+      0.04190339012197242
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1375,
+    "ler": 0.041961669921875,
+    "ci": [
+      0.03984388016377508,
+      0.044186844554484274
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1345,
+    "ler": 0.041046142578125,
+    "ci": [
+      0.038951237047298165,
+      0.043248647624425623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1447,
+    "ler": 0.044158935546875,
+    "ci": [
+      0.04198735480208305,
+      0.04643738602786165
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1539,
+    "ler": 0.046966552734375,
+    "ci": [
+      0.04472841762395993,
+      0.049310899348693815
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1462,
+    "ler": 0.04461669921875,
+    "ci": [
+      0.042434105188601905,
+      0.04690605566461057
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1372,
+    "ler": 0.0418701171875,
+    "ci": [
+      0.03975460305190313,
+      0.04409303766170267
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1338,
+    "ler": 0.04083251953125,
+    "ci": [
+      0.03874299507601608,
+      0.04302969358484942
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1348,
+    "ler": 0.0411376953125,
+    "ci": [
+      0.039040488450288284,
+      0.043342480226089074
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1348,
+    "ler": 0.0411376953125,
+    "ci": [
+      0.039040488450288284,
+      0.043342480226089074
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1364,
+    "ler": 0.0416259765625,
+    "ci": [
+      0.03951654456741184,
+      0.043842872133784475
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1281,
+    "ler": 0.039093017578125,
+    "ci": [
+      0.03704791393400499,
+      0.04124617863844294
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 2381,
+    "ler": 0.072662353515625,
+    "ci": [
+      0.06990152835036086,
+      0.07552336592839094
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 2399,
+    "ler": 0.073211669921875,
+    "ci": [
+      0.07044101535001746,
+      0.07608238295665568
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 2406,
+    "ler": 0.07342529296875,
+    "ci": [
+      0.07065082834895198,
+      0.07629976596857943
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 2406,
+    "ler": 0.07342529296875,
+    "ci": [
+      0.07065082834895198,
+      0.07629976596857943
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 2406,
+    "ler": 0.07342529296875,
+    "ci": [
+      0.07065082834895198,
+      0.07629976596857943
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 2406,
+    "ler": 0.07342529296875,
+    "ci": [
+      0.07065082834895198,
+      0.07629976596857943
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 2405,
+    "ler": 0.073394775390625,
+    "ci": [
+      0.07062085463682223,
+      0.07626871167915801
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 2399,
+    "ler": 0.073211669921875,
+    "ci": [
+      0.07044101535001746,
+      0.07608238295665568
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 2403,
+    "ler": 0.073333740234375,
+    "ci": [
+      0.07056090763880361,
+      0.07620660267407424
+    ],
+    "resets": 1
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 2406,
+    "ler": 0.07342529296875,
+    "ci": [
+      0.07065082834895198,
+      0.07629976596857943
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 2391,
+    "ler": 0.072967529296875,
+    "ci": [
+      0.07020123761981932,
+      0.07583393667444431
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 2397,
+    "ler": 0.073150634765625,
+    "ci": [
+      0.07038107006055999,
+      0.07602027224301075
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 2435,
+    "ler": 0.074310302734375,
+    "ci": [
+      0.0715201274300715,
+      0.0772002789324443
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 2442,
+    "ler": 0.07452392578125,
+    "ci": [
+      0.07172997591154749,
+      0.07741762646182661
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 2442,
+    "ler": 0.07452392578125,
+    "ci": [
+      0.07172997591154749,
+      0.07741762646182661
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 2442,
+    "ler": 0.07452392578125,
+    "ci": [
+      0.07172997591154749,
+      0.07741762646182661
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 2441,
+    "ler": 0.074493408203125,
+    "ci": [
+      0.07169999713914468,
+      0.07738657723267822
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 2435,
+    "ler": 0.074310302734375,
+    "ci": [
+      0.0715201274300715,
+      0.0772002789324443
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 2435,
+    "ler": 0.074310302734375,
+    "ci": [
+      0.0715201274300715,
+      0.0772002789324443
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 2441,
+    "ler": 0.074493408203125,
+    "ci": [
+      0.07169999713914468,
+      0.07738657723267822
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 2440,
+    "ler": 0.074462890625,
+    "ci": [
+      0.07167001850591276,
+      0.07735552786435895
+    ],
+    "resets": 1
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 2410,
+    "ler": 0.07354736328125,
+    "ci": [
+      0.07077072461637328,
+      0.07642398170736288
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 246,
+    "ler": 0.00750732421875,
+    "ci": [
+      0.006628703948025538,
+      0.00850140701894557
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 229,
+    "ler": 0.006988525390625,
+    "ci": [
+      0.006142532181749014,
+      0.007950102758851944
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1326,
+    "ler": 0.04046630859375,
+    "ci": [
+      0.038386045943585086,
+      0.04265430669866619
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1225,
+    "ler": 0.037384033203125,
+    "ci": [
+      0.03538366556213203,
+      0.03949285892344953
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1250,
+    "ler": 0.03814697265625,
+    "ci": [
+      0.0361264950580756,
+      0.04027572946628558
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1281,
+    "ler": 0.039093017578125,
+    "ci": [
+      0.03704791393400499,
+      0.04124617863844294
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1268,
+    "ler": 0.0386962890625,
+    "ci": [
+      0.036661471327434074,
+      0.040839257224848456
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1227,
+    "ler": 0.037445068359375,
+    "ci": [
+      0.035443083527260555,
+      0.03955549696142337
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1225,
+    "ler": 0.037384033203125,
+    "ci": [
+      0.03538366556213203,
+      0.03949285892344953
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1225,
+    "ler": 0.037384033203125,
+    "ci": [
+      0.03538366556213203,
+      0.03949285892344953
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1232,
+    "ler": 0.03759765625,
+    "ci": [
+      0.03559163487200766,
+      0.039712085624432195
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1232,
+    "ler": 0.03759765625,
+    "ci": [
+      0.03559163487200766,
+      0.039712085624432195
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1214,
+    "ler": 0.03704833984375,
+    "ci": [
+      0.035056893219204535,
+      0.039148323249313985
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1299,
+    "ler": 0.039642333984375,
+    "ci": [
+      0.037583084629490664,
+      0.0418095119708786
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1207,
+    "ler": 0.036834716796875,
+    "ci": [
+      0.0348489706865476,
+      0.03892904977111261
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1235,
+    "ler": 0.037689208984375,
+    "ci": [
+      0.03568077007213531,
+      0.039806034428958095
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1257,
+    "ler": 0.038360595703125,
+    "ci": [
+      0.0363345277231083,
+      0.04049489281211119
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1248,
+    "ler": 0.0380859375,
+    "ci": [
+      0.03606706037195326,
+      0.040213108149305565
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1217,
+    "ler": 0.037139892578125,
+    "ci": [
+      0.03514600848986837,
+      0.03924229198330371
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1205,
+    "ler": 0.036773681640625,
+    "ci": [
+      0.03478956763300717,
+      0.038866396821550686
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1207,
+    "ler": 0.036834716796875,
+    "ci": [
+      0.0348489706865476,
+      0.03892904977111261
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1207,
+    "ler": 0.036834716796875,
+    "ci": [
+      0.0348489706865476,
+      0.03892904977111261
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1211,
+    "ler": 0.036956787109375,
+    "ci": [
+      0.034967781311485355,
+      0.03905435115237961
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1195,
+    "ler": 0.036468505859375,
+    "ci": [
+      0.03449257509932665,
+      0.038553109339719345
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 826,
+    "ler": 0.02520751953125,
+    "ci": [
+      0.02356508795481512,
+      0.026961263911843482
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 752,
+    "ler": 0.02294921875,
+    "ci": [
+      0.021382932521334247,
+      0.02462734723053664
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 747,
+    "ler": 0.022796630859375,
+    "ci": [
+      0.021235631345229856,
+      0.024469508398885106
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 757,
+    "ler": 0.023101806640625,
+    "ci": [
+      0.021530252431785097,
+      0.024785167327841712
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 762,
+    "ler": 0.02325439453125,
+    "ci": [
+      0.021677590895855265,
+      0.024942968871527475
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 748,
+    "ler": 0.0228271484375,
+    "ci": [
+      0.02126509007292746,
+      0.024501077672738684
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 750,
+    "ler": 0.02288818359375,
+    "ci": [
+      0.02132400979254973,
+      0.02456421395621879
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 750,
+    "ler": 0.02288818359375,
+    "ci": [
+      0.02132400979254973,
+      0.02456421395621879
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 749,
+    "ler": 0.022857666015625,
+    "ci": [
+      0.021294549555858994,
+      0.024532646191358337
+    ],
+    "resets": 2
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 749,
+    "ler": 0.022857666015625,
+    "ci": [
+      0.021294549555858994,
+      0.024532646191358337
+    ],
+    "resets": 2
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 741,
+    "ler": 0.022613525390625,
+    "ci": [
+      0.021058894922163573,
+      0.024280076812644272
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 764,
+    "ler": 0.0233154296875,
+    "ci": [
+      0.021736531436575866,
+      0.025006084333909242
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 714,
+    "ler": 0.02178955078125,
+    "ci": [
+      0.02026392696775088,
+      0.02342728872517496
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 719,
+    "ler": 0.021942138671875,
+    "ci": [
+      0.02041109974060083,
+      0.02358525596008094
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 714,
+    "ler": 0.02178955078125,
+    "ci": [
+      0.02026392696775088,
+      0.02342728872517496
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 714,
+    "ler": 0.02178955078125,
+    "ci": [
+      0.02026392696775088,
+      0.02342728872517496
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 716,
+    "ler": 0.0218505859375,
+    "ci": [
+      0.020322793663081574,
+      0.02349047803294664
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 713,
+    "ler": 0.021759033203125,
+    "ci": [
+      0.02023449483193929,
+      0.02339569285943537
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 714,
+    "ler": 0.02178955078125,
+    "ci": [
+      0.02026392696775088,
+      0.02342728872517496
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 714,
+    "ler": 0.02178955078125,
+    "ci": [
+      0.02026392696775088,
+      0.02342728872517496
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 705,
+    "ler": 0.021514892578125,
+    "ci": [
+      0.019999067050373548,
+      0.023142896628591626
+    ],
+    "resets": 2
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 702,
+    "ler": 0.02142333984375,
+    "ci": [
+      0.01991079517529031,
+      0.02304808449902131
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1218,
+    "ler": 0.03717041015625,
+    "ci": [
+      0.03517571432534494,
+      0.039273614149378314
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1197,
+    "ler": 0.036529541015625,
+    "ci": [
+      0.03455197056271105,
+      0.038615769879437316
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1288,
+    "ler": 0.039306640625,
+    "ci": [
+      0.03725602267912958,
+      0.04146526590417666
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1371,
+    "ler": 0.041839599609375,
+    "ci": [
+      0.03972484464098185,
+      0.04406176807107277
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1314,
+    "ler": 0.04010009765625,
+    "ci": [
+      0.038029144205007845,
+      0.04227887241862921
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1213,
+    "ler": 0.037017822265625,
+    "ci": [
+      0.035027188875712566,
+      0.03911699959125476
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1185,
+    "ler": 0.036163330078125,
+    "ci": [
+      0.03419562079186526,
+      0.03823978363166889
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1197,
+    "ler": 0.036529541015625,
+    "ci": [
+      0.03455197056271105,
+      0.038615769879437316
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1197,
+    "ler": 0.036529541015625,
+    "ci": [
+      0.03455197056271105,
+      0.038615769879437316
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1208,
+    "ler": 0.036865234375,
+    "ci": [
+      0.034878672778723856,
+      0.038960375680487554
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1152,
+    "ler": 0.03515625,
+    "ci": [
+      0.03321594870668381,
+      0.037205531665661214
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1252,
+    "ler": 0.0382080078125,
+    "ci": [
+      0.03618593117723763,
+      0.04033834935022593
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1208,
+    "ler": 0.036865234375,
+    "ci": [
+      0.034878672778723856,
+      0.038960375680487554
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1318,
+    "ler": 0.04022216796875,
+    "ci": [
+      0.038148106147063474,
+      0.04240402248277832
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1399,
+    "ler": 0.042694091796875,
+    "ci": [
+      0.04055819755324626,
+      0.04493719920224154
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1322,
+    "ler": 0.04034423828125,
+    "ci": [
+      0.03826707340094374,
+      0.042529167235102784
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1230,
+    "ler": 0.03753662109375,
+    "ci": [
+      0.03553221323364639,
+      0.03964945125969109
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1195,
+    "ler": 0.036468505859375,
+    "ci": [
+      0.03449257509932665,
+      0.038553109339719345
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1208,
+    "ler": 0.036865234375,
+    "ci": [
+      0.034878672778723856,
+      0.038960375680487554
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1208,
+    "ler": 0.036865234375,
+    "ci": [
+      0.034878672778723856,
+      0.038960375680487554
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1220,
+    "ler": 0.0372314453125,
+    "ci": [
+      0.03523512711153727,
+      0.03933625736628836
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1143,
+    "ler": 0.034881591796875,
+    "ci": [
+      0.032948840831047606,
+      0.03692338752733675
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 2239,
+    "ler": 0.068328857421875,
+    "ci": [
+      0.06564725237540717,
+      0.07111166568307631
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 2296,
+    "ler": 0.070068359375,
+    "ci": [
+      0.0673545897314952,
+      0.07288292441540582
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 2295,
+    "ler": 0.070037841796875,
+    "ci": [
+      0.06732463215317959,
+      0.07285185399217027
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 2288,
+    "ler": 0.06982421875,
+    "ci": [
+      0.06711493335375339,
+      0.07263435678073817
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 2286,
+    "ler": 0.06976318359375,
+    "ci": [
+      0.0670550207794983,
+      0.07257221335189086
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 2290,
+    "ler": 0.06988525390625,
+    "ci": [
+      0.06717484653681703,
+      0.07269649960077688
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 2293,
+    "ler": 0.069976806640625,
+    "ci": [
+      0.06726471745131635,
+      0.07278971269093112
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 2287,
+    "ler": 0.069793701171875,
+    "ci": [
+      0.06708497699047863,
+      0.07260328514246173
+    ],
+    "resets": 10
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 2291,
+    "ler": 0.069915771484375,
+    "ci": [
+      0.06720480335642164,
+      0.07272757078272347
+    ],
+    "resets": 7
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 2304,
+    "ler": 0.0703125,
+    "ci": [
+      0.06759425580317649,
+      0.07313148235613404
+    ],
+    "resets": 2
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 2254,
+    "ler": 0.06878662109375,
+    "ci": [
+      0.06609650299718818,
+      0.07157783508456307
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 2193,
+    "ler": 0.066925048828125,
+    "ci": [
+      0.0642697719544484,
+      0.06968185803268055
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 2289,
+    "ler": 0.069854736328125,
+    "ci": [
+      0.06714488986923026,
+      0.07266542826681249
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 2258,
+    "ler": 0.06890869140625,
+    "ci": [
+      0.06621630908149284,
+      0.07170214100646316
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 2258,
+    "ler": 0.06890869140625,
+    "ci": [
+      0.06621630908149284,
+      0.07170214100646316
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 2257,
+    "ler": 0.068878173828125,
+    "ci": [
+      0.0661863573276553,
+      0.0716710647587495
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 2256,
+    "ler": 0.06884765625,
+    "ci": [
+      0.06615640572892835,
+      0.07163998835592526
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 2274,
+    "ler": 0.06939697265625,
+    "ci": [
+      0.06669555816043317,
+      0.07219933995234178
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 2289,
+    "ler": 0.069854736328125,
+    "ci": [
+      0.06714488986923026,
+      0.07266542826681249
+    ],
+    "resets": 7
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 2274,
+    "ler": 0.06939697265625,
+    "ci": [
+      0.06669555816043317,
+      0.07219933995234178
+    ],
+    "resets": 4
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 2263,
+    "ler": 0.069061279296875,
+    "ci": [
+      0.06636607017400514,
+      0.07185751992170678
+    ],
+    "resets": 1
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 3,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 2203,
+    "ler": 0.067230224609375,
+    "ci": [
+      0.06456919550057992,
+      0.06999271450206086
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 135,
+    "ler": 0.004119873046875,
+    "ci": [
+      0.0034820621653530023,
+      0.0048739406294365335
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 140,
+    "ler": 0.0042724609375,
+    "ci": [
+      0.0036220052638922754,
+      0.005039137538653187
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1747,
+    "ler": 0.053314208984375,
+    "ci": [
+      0.05093363474432107,
+      0.05579950655097923
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1662,
+    "ler": 0.05072021484375,
+    "ci": [
+      0.04839658754793541,
+      0.053149173615514134
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1705,
+    "ler": 0.052032470703125,
+    "ci": [
+      0.0496798272373989,
+      0.05449013799275161
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1729,
+    "ler": 0.052764892578125,
+    "ci": [
+      0.05039623989806425,
+      0.05523839736931472
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1711,
+    "ler": 0.052215576171875,
+    "ci": [
+      0.049858918088961875,
+      0.05467721515049575
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1673,
+    "ler": 0.051055908203125,
+    "ci": [
+      0.04872481684138281,
+      0.05349225233912978
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1659,
+    "ler": 0.050628662109375,
+    "ci": [
+      0.04830707546302142,
+      0.05305560169577457
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1662,
+    "ler": 0.05072021484375,
+    "ci": [
+      0.04839658754793541,
+      0.053149173615514134
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1662,
+    "ler": 0.05072021484375,
+    "ci": [
+      0.04839658754793541,
+      0.053149173615514134
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1662,
+    "ler": 0.05072021484375,
+    "ci": [
+      0.04839658754793541,
+      0.053149173615514134
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1651,
+    "ler": 0.050384521484375,
+    "ci": [
+      0.04806838710162907,
+      0.05280606604475743
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1785,
+    "ler": 0.054473876953125,
+    "ci": [
+      0.05206837007671038,
+      0.056983835277534964
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1668,
+    "ler": 0.0509033203125,
+    "ci": [
+      0.04857561814916882,
+      0.05333631102358784
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1686,
+    "ler": 0.05145263671875,
+    "ci": [
+      0.049112761012361714,
+      0.05389767218831629
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1710,
+    "ler": 0.05218505859375,
+    "ci": [
+      0.04982906904064005,
+      0.05464603619726639
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1699,
+    "ler": 0.051849365234375,
+    "ci": [
+      0.04950074466309366,
+      0.05430305255774974
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1670,
+    "ler": 0.05096435546875,
+    "ci": [
+      0.048635296915901946,
+      0.05339868825995708
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1668,
+    "ler": 0.0509033203125,
+    "ci": [
+      0.04857561814916882,
+      0.05333631102358784
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1667,
+    "ler": 0.050872802734375,
+    "ci": [
+      0.04854577912148235,
+      0.053305122049723125
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1667,
+    "ler": 0.050872802734375,
+    "ci": [
+      0.04854577912148235,
+      0.053305122049723125
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1667,
+    "ler": 0.050872802734375,
+    "ci": [
+      0.04854577912148235,
+      0.053305122049723125
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1657,
+    "ler": 0.050567626953125,
+    "ci": [
+      0.04824740193448089,
+      0.05299321922121272
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 571,
+    "ler": 0.017425537109375,
+    "ci": [
+      0.016064265138040323,
+      0.01889994633306602
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 528,
+    "ler": 0.01611328125,
+    "ci": [
+      0.014805590822737092,
+      0.01753441658166828
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 530,
+    "ler": 0.01617431640625,
+    "ci": [
+      0.014864084234091393,
+      0.017597979173416347
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 528,
+    "ler": 0.01611328125,
+    "ci": [
+      0.014805590822737092,
+      0.01753441658166828
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 530,
+    "ler": 0.01617431640625,
+    "ci": [
+      0.014864084234091393,
+      0.017597979173416347
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 528,
+    "ler": 0.01611328125,
+    "ci": [
+      0.014805590822737092,
+      0.01753441658166828
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 526,
+    "ler": 0.01605224609375,
+    "ci": [
+      0.01474710244912895,
+      0.01747084895217405
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 526,
+    "ler": 0.01605224609375,
+    "ci": [
+      0.01474710244912895,
+      0.01747084895217405
+    ],
+    "resets": 4
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 525,
+    "ler": 0.016021728515625,
+    "ci": [
+      0.014717860160293004,
+      0.017439063239458815
+    ],
+    "resets": 4
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 522,
+    "ler": 0.01593017578125,
+    "ci": [
+      0.01463014092836353,
+      0.017343698466734725
+    ],
+    "resets": 4
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 509,
+    "ler": 0.015533447265625,
+    "ci": [
+      0.014250158734924532,
+      0.01693031664000832
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 589,
+    "ler": 0.017974853515625,
+    "ci": [
+      0.01659178230651973,
+      0.019470933192507946
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 532,
+    "ler": 0.0162353515625,
+    "ci": [
+      0.014922582655220694,
+      0.017661536755389416
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 533,
+    "ler": 0.016265869140625,
+    "ci": [
+      0.014951833735781543,
+      0.017693313676379753
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 540,
+    "ler": 0.0164794921875,
+    "ci": [
+      0.015156625887141208,
+      0.017915717535878388
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 546,
+    "ler": 0.01666259765625,
+    "ci": [
+      0.015332209581287075,
+      0.018106301851039633
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 533,
+    "ler": 0.016265869140625,
+    "ci": [
+      0.014951833735781543,
+      0.017693313676379753
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 532,
+    "ler": 0.0162353515625,
+    "ci": [
+      0.014922582655220694,
+      0.017661536755389416
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 536,
+    "ler": 0.016357421875,
+    "ci": [
+      0.015039594416223063,
+      0.01778863700059179
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 536,
+    "ler": 0.016357421875,
+    "ci": [
+      0.015039594416223063,
+      0.01778863700059179
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 524,
+    "ler": 0.0159912109375,
+    "ci": [
+      0.014688619141502976,
+      0.017407276256697655
+    ],
+    "resets": 2
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 523,
+    "ler": 0.015960693359375,
+    "ci": [
+      0.014659379396330333,
+      0.01737548800031911
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1619,
+    "ler": 0.049407958984375,
+    "ci": [
+      0.04711378875222538,
+      0.05180776834452319
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1582,
+    "ler": 0.04827880859375,
+    "ci": [
+      0.04601035077898577,
+      0.050653170260368946
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1767,
+    "ler": 0.053924560546875,
+    "ci": [
+      0.051530824498264696,
+      0.05642287682805931
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1956,
+    "ler": 0.0596923828125,
+    "ci": [
+      0.05717840249120293,
+      0.06230959112829511
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1824,
+    "ler": 0.0556640625,
+    "ci": [
+      0.05323329036768205,
+      0.05819900704705953
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1648,
+    "ler": 0.05029296875,
+    "ci": [
+      0.0479788829313367,
+      0.052712486210396245
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1580,
+    "ler": 0.0482177734375,
+    "ci": [
+      0.04595071535286521,
+      0.05059074968338714
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1582,
+    "ler": 0.04827880859375,
+    "ci": [
+      0.04601035077898577,
+      0.050653170260368946
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1582,
+    "ler": 0.04827880859375,
+    "ci": [
+      0.04601035077898577,
+      0.050653170260368946
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1594,
+    "ler": 0.04864501953125,
+    "ci": [
+      0.04636818475168654,
+      0.0510276723062824
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1515,
+    "ler": 0.046234130859375,
+    "ci": [
+      0.044013132655107645,
+      0.04856151228031766
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1721,
+    "ler": 0.052520751953125,
+    "ci": [
+      0.05015742112402988,
+      0.05498899213093961
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1689,
+    "ler": 0.051544189453125,
+    "ci": [
+      0.04920229221257046,
+      0.05399122499276109
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1816,
+    "ler": 0.055419921875,
+    "ci": [
+      0.05299430612428392,
+      0.05794976727804817
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 2049,
+    "ler": 0.062530517578125,
+    "ci": [
+      0.05995991583609788,
+      0.06520368192766038
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1893,
+    "ler": 0.057769775390625,
+    "ci": [
+      0.05529507615822115,
+      0.06034815336355221
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1717,
+    "ler": 0.052398681640625,
+    "ci": [
+      0.050038017176692,
+      0.054864284072072736
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1668,
+    "ler": 0.0509033203125,
+    "ci": [
+      0.04857561814916882,
+      0.05333631102358784
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1689,
+    "ler": 0.051544189453125,
+    "ci": [
+      0.04920229221257046,
+      0.05399122499276109
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1688,
+    "ler": 0.051513671875,
+    "ci": [
+      0.049172448245890545,
+      0.05396004095788982
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1688,
+    "ler": 0.051513671875,
+    "ci": [
+      0.049172448245890545,
+      0.05396004095788982
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1633,
+    "ler": 0.049835205078125,
+    "ci": [
+      0.047531394765954395,
+      0.052244554352510776
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 3299,
+    "ler": 0.100677490234375,
+    "ci": [
+      0.09746612494115937,
+      0.10398247476158055
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 3461,
+    "ler": 0.105621337890625,
+    "ci": [
+      0.1023395619755651,
+      0.10899557397846685
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 3309,
+    "ler": 0.100982666015625,
+    "ci": [
+      0.09776688567514867,
+      0.10429199404310312
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 3271,
+    "ler": 0.099822998046875,
+    "ci": [
+      0.09662404420989369,
+      0.10311577144941304
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 3420,
+    "ler": 0.1043701171875,
+    "ci": [
+      0.1011059402259934,
+      0.10772704766443994
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "x",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 3242,
+    "ler": 0.09893798828125,
+    "ci": [
+      0.09575196649393498,
+      0.10221803712038736
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 121,
+    "ler": 0.003692626953125,
+    "ci": [
+      0.003091528797718319,
+      0.004410081975354623
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "stationary",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 137,
+    "ler": 0.004180908203125,
+    "ci": [
+      0.003538011644399545,
+      0.004940047153492362
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1547,
+    "ler": 0.047210693359375,
+    "ci": [
+      0.04496688015851729,
+      0.04956066082654594
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1469,
+    "ler": 0.044830322265625,
+    "ci": [
+      0.04264261079467666,
+      0.04712474606939412
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1510,
+    "ler": 0.04608154296875,
+    "ci": [
+      0.04386413455520395,
+      0.04840537037246542
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1534,
+    "ler": 0.04681396484375,
+    "ci": [
+      0.04457938717527691,
+      0.04915478978962091
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1515,
+    "ler": 0.046234130859375,
+    "ci": [
+      0.044013132655107645,
+      0.04856151228031766
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1485,
+    "ler": 0.045318603515625,
+    "ci": [
+      0.0431192471814821,
+      0.04762455770740764
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1459,
+    "ler": 0.044525146484375,
+    "ci": [
+      0.042344749929988254,
+      0.046812326918570665
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1469,
+    "ler": 0.044830322265625,
+    "ci": [
+      0.04264261079467666,
+      0.04712474606939412
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1469,
+    "ler": 0.044830322265625,
+    "ci": [
+      0.04264261079467666,
+      0.04712474606939412
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1469,
+    "ler": 0.044830322265625,
+    "ci": [
+      0.04264261079467666,
+      0.04712474606939412
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1449,
+    "ler": 0.044219970703125,
+    "ci": [
+      0.04204691776594729,
+      0.046499879067099785
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1543,
+    "ler": 0.047088623046875,
+    "ci": [
+      0.04484764677149194,
+      0.04943578220736656
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1447,
+    "ler": 0.044158935546875,
+    "ci": [
+      0.04198735480208305,
+      0.04643738602786165
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1483,
+    "ler": 0.045257568359375,
+    "ci": [
+      0.04305966369245394,
+      0.04756208519333344
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1539,
+    "ler": 0.046966552734375,
+    "ci": [
+      0.04472841762395993,
+      0.049310899348693815
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1505,
+    "ler": 0.045928955078125,
+    "ci": [
+      0.0437151432868786,
+      0.04824922163303484
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1455,
+    "ler": 0.044403076171875,
+    "ci": [
+      0.04222561360452411,
+      0.04668735123783007
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1447,
+    "ler": 0.044158935546875,
+    "ci": [
+      0.04198735480208305,
+      0.04643738602786165
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1447,
+    "ler": 0.044158935546875,
+    "ci": [
+      0.04198735480208305,
+      0.04643738602786165
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1447,
+    "ler": 0.044158935546875,
+    "ci": [
+      0.04198735480208305,
+      0.04643738602786165
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1447,
+    "ler": 0.044158935546875,
+    "ci": [
+      0.04198735480208305,
+      0.04643738602786165
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "abrupt",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1443,
+    "ler": 0.044036865234375,
+    "ci": [
+      0.041868232361584545,
+      0.04631239646215542
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 604,
+    "ler": 0.0184326171875,
+    "ci": [
+      0.01703164606433402,
+      0.019946489457961437
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 535,
+    "ler": 0.016326904296875,
+    "ci": [
+      0.015010339619698219,
+      0.01775686379556545
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 534,
+    "ler": 0.01629638671875,
+    "ci": [
+      0.0149810860584152,
+      0.017725089355297284
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 532,
+    "ler": 0.0162353515625,
+    "ci": [
+      0.014922582655220694,
+      0.017661536755389416
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 529,
+    "ler": 0.016143798828125,
+    "ci": [
+      0.014834836900450335,
+      0.01756619850550622
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 532,
+    "ler": 0.0162353515625,
+    "ci": [
+      0.014922582655220694,
+      0.017661536755389416
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 533,
+    "ler": 0.016265869140625,
+    "ci": [
+      0.014951833735781543,
+      0.017693313676379753
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 535,
+    "ler": 0.016326904296875,
+    "ci": [
+      0.015010339619698219,
+      0.01775686379556545
+    ],
+    "resets": 4
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 533,
+    "ler": 0.016265869140625,
+    "ci": [
+      0.014951833735781543,
+      0.017693313676379753
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 537,
+    "ler": 0.016387939453125,
+    "ci": [
+      0.015068850444598015,
+      0.017820408973768027
+    ],
+    "resets": 2
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 525,
+    "ler": 0.016021728515625,
+    "ci": [
+      0.014717860160293004,
+      0.017439063239458815
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 589,
+    "ler": 0.017974853515625,
+    "ci": [
+      0.01659178230651973,
+      0.019470933192507946
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 512,
+    "ler": 0.015625,
+    "ci": [
+      0.01433782729686059,
+      0.017025732082725814
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 517,
+    "ler": 0.015777587890625,
+    "ci": [
+      0.014483967873417316,
+      0.01718473151392502
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 512,
+    "ler": 0.015625,
+    "ci": [
+      0.01433782729686059,
+      0.017025732082725814
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 507,
+    "ler": 0.015472412109375,
+    "ci": [
+      0.014191719667072352,
+      0.01686669970475813
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 511,
+    "ler": 0.015594482421875,
+    "ci": [
+      0.014308603119973076,
+      0.016993928258062146
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 513,
+    "ler": 0.015655517578125,
+    "ci": [
+      0.014367052791581991,
+      0.017057534589555598
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 515,
+    "ler": 0.015716552734375,
+    "ci": [
+      0.014425507719412164,
+      0.017121135664827803
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 515,
+    "ler": 0.015716552734375,
+    "ci": [
+      0.014425507719412164,
+      0.017121135664827803
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 516,
+    "ler": 0.0157470703125,
+    "ci": [
+      0.014454737145009425,
+      0.01715293424078172
+    ],
+    "resets": 3
+  },
+  {
+    "phase": "validation",
+    "scenario": "gradual",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 506,
+    "ler": 0.01544189453125,
+    "ci": [
+      0.014162502136750828,
+      0.016834889233528466
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1508,
+    "ler": 0.0460205078125,
+    "ci": [
+      0.043804537226275746,
+      0.048342911698291254
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1458,
+    "ler": 0.04449462890625,
+    "ci": [
+      0.04231496541741441,
+      0.04678108342959333
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1624,
+    "ler": 0.049560546875,
+    "ci": [
+      0.04726292822039362,
+      0.05196376888411088
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1798,
+    "ler": 0.05487060546875,
+    "ci": [
+      0.05245664091654556,
+      0.057388928457865196
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1655,
+    "ler": 0.050506591796875,
+    "ci": [
+      0.04818772936363916,
+      0.052930835788952094
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1536,
+    "ler": 0.046875,
+    "ci": [
+      0.04463899855492581,
+      0.04921723441307438
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1454,
+    "ler": 0.04437255859375,
+    "ci": [
+      0.04219583024277883,
+      0.046656106598024175
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1458,
+    "ler": 0.04449462890625,
+    "ci": [
+      0.04231496541741441,
+      0.04678108342959333
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1458,
+    "ler": 0.04449462890625,
+    "ci": [
+      0.04231496541741441,
+      0.04678108342959333
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1458,
+    "ler": 0.04449462890625,
+    "ci": [
+      0.04231496541741441,
+      0.04678108342959333
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1404,
+    "ler": 0.0428466796875,
+    "ci": [
+      0.04070703591697137,
+      0.04509350084627236
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 1510,
+    "ler": 0.04608154296875,
+    "ci": [
+      0.04386413455520395,
+      0.04840537037246542
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 1497,
+    "ler": 0.045684814453125,
+    "ci": [
+      0.043476771548221965,
+      0.04799936935928201
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 1609,
+    "ler": 0.049102783203125,
+    "ci": [
+      0.04681552840155097,
+      0.05149574867968576
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 1813,
+    "ler": 0.055328369140625,
+    "ci": [
+      0.05290469049856269,
+      0.057856298899115845
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 1654,
+    "ler": 0.05047607421875,
+    "ci": [
+      0.04815789343786858,
+      0.052899643713171476
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 1522,
+    "ler": 0.04644775390625,
+    "ci": [
+      0.04422174141088134,
+      0.04878009953540226
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 1479,
+    "ler": 0.045135498046875,
+    "ci": [
+      0.042940500081249326,
+      0.0474371367983333
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 1497,
+    "ler": 0.045684814453125,
+    "ci": [
+      0.043476771548221965,
+      0.04799936935928201
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 1497,
+    "ler": 0.045684814453125,
+    "ci": [
+      0.043476771548221965,
+      0.04799936935928201
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 1497,
+    "ler": 0.045684814453125,
+    "ci": [
+      0.043476771548221965,
+      0.04799936935928201
+    ],
+    "resets": 21
+  },
+  {
+    "phase": "validation",
+    "scenario": "rapid",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 1441,
+    "ler": 0.043975830078125,
+    "ci": [
+      0.041808672889557114,
+      0.046249899931080474
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 2950,
+    "ler": 0.09002685546875,
+    "ci": [
+      0.08697565227265115,
+      0.09317417488872508
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 3263,
+    "ler": 0.099578857421875,
+    "ci": [
+      0.09638346314935138,
+      0.10286812849754585
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 101,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 2968,
+    "ler": 0.090576171875,
+    "ci": [
+      0.08751640477414817,
+      0.09373192641514942
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "fixed",
+    "shots": 32768,
+    "failures": 2925,
+    "ler": 0.089263916015625,
+    "ci": [
+      0.08622466495280592,
+      0.0923994621697907
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:2",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:8",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "window:16",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.1",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.3",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "ewma:0.7",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.005",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.02",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "change_window:0.05",
+    "shots": 32768,
+    "failures": 3196,
+    "ler": 0.0975341796875,
+    "ci": [
+      0.09436883448827996,
+      0.10079388105468787
+    ],
+    "resets": 0
+  },
+  {
+    "phase": "validation",
+    "scenario": "off_bank",
+    "distance": 5,
+    "basis": "z",
+    "seed": 202,
+    "decoder": "oracle",
+    "shots": 32768,
+    "failures": 2906,
+    "ler": 0.08868408203125,
+    "ci": [
+      0.08565395998549351,
+      0.09181063510763059
+    ],
+    "resets": 0
+  }
+]

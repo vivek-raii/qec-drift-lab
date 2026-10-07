@@ -1,0 +1,7 @@
+{
+  "primary_positive": false,
+  "novelty_established": false,
+  "verdict": "The proposed change-sensitive heuristic did not establish a robust improvement over the selected sliding-window baseline in the primary abrupt-drift experiment. This is a reproducible engineering benchmark, not an established novel QEC method.",
+  "engineering_value": "Reproducible causal decoding benchmark, noisy-ancilla circuits, independent validation/test streams, uncertainty analysis, CLI, and results explorer.",
+  "deployment_recommendation": "Hold public portfolio update pending user decision: the requested novel research significance has not been established."
+}

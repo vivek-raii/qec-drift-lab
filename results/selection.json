@@ -1,0 +1,24 @@
+{
+  "selected": {
+    "window": "window:2",
+    "ewma": "ewma:0.7",
+    "change_window": "change_window:0.005"
+  },
+  "validation_failures": {
+    "window": {
+      "window:2": 51934,
+      "window:8": 53130,
+      "window:16": 54523
+    },
+    "ewma": {
+      "ewma:0.1": 53486,
+      "ewma:0.3": 52260,
+      "ewma:0.7": 51791
+    },
+    "change_window": {
+      "change_window:0.005": 51930,
+      "change_window:0.02": 51935,
+      "change_window:0.05": 51981
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "http": {
+    "/": 200,
+    "/app.mjs": 200,
+    "/style.css": 200,
+    "/data/study.json": 200,
+    "/downloads/qec-drift-source.zip": 200,
+    "/downloads/REPORT.md": 200,
+    "/downloads/PROTOCOL.md": 200,
+    "/downloads/metrics.csv": 200,
+    "/downloads/comparisons.json": 200,
+    "/downloads/logical-failures.png": 200
+  },
+  "cli_choice_agreement": true,
+  "browser": "Desktop filters, stream slider, single and double X error demo checked; 390px responsive layout had no horizontal overflow; no captured browser console errors."
+}

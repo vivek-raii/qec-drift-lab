@@ -1,0 +1,542 @@
+[
+  {
+    "scenario": "stationary",
+    "proposed": "change_window:0.005",
+    "baseline": "window:2",
+    "shots": 655360,
+    "proposed_failures": 3430,
+    "baseline_failures": 3430,
+    "paired_wins": 0,
+    "paired_losses": 0,
+    "absolute_reduction": 0.0,
+    "relative_reduction": 0.0,
+    "seed_bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "block_bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "scenario": "stationary",
+    "proposed": "change_window:0.005",
+    "baseline": "ewma:0.7",
+    "shots": 655360,
+    "proposed_failures": 3430,
+    "baseline_failures": 3430,
+    "paired_wins": 0,
+    "paired_losses": 0,
+    "absolute_reduction": 0.0,
+    "relative_reduction": 0.0,
+    "seed_bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "block_bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "scenario": "stationary",
+    "proposed": "change_window:0.005",
+    "baseline": "fixed",
+    "shots": 655360,
+    "proposed_failures": 3430,
+    "baseline_failures": 3430,
+    "paired_wins": 0,
+    "paired_losses": 0,
+    "absolute_reduction": 0.0,
+    "relative_reduction": 0.0,
+    "seed_bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "block_bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "scenario": "stationary",
+    "proposed": "change_window:0.005",
+    "baseline": "oracle",
+    "shots": 655360,
+    "proposed_failures": 3430,
+    "baseline_failures": 3430,
+    "paired_wins": 0,
+    "paired_losses": 0,
+    "absolute_reduction": 0.0,
+    "relative_reduction": 0.0,
+    "seed_bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "block_bootstrap_ci": [
+      0.0,
+      0.0
+    ],
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "scenario": "abrupt",
+    "proposed": "change_window:0.005",
+    "baseline": "window:2",
+    "shots": 655360,
+    "proposed_failures": 28354,
+    "baseline_failures": 28352,
+    "paired_wins": 11,
+    "paired_losses": 13,
+    "absolute_reduction": -3.0517578125e-06,
+    "relative_reduction": -7.054176072234762e-05,
+    "seed_bootstrap_ci": [
+      -1.8310546875e-05,
+      1.52587890625e-05
+    ],
+    "block_bootstrap_ci": [
+      -2.13623046875e-05,
+      1.220703125e-05
+    ],
+    "seed_differences": [
+      -1.52587890625e-05,
+      0.0,
+      -3.0517578125e-05,
+      0.0,
+      3.0517578125e-05
+    ]
+  },
+  {
+    "scenario": "abrupt",
+    "proposed": "change_window:0.005",
+    "baseline": "ewma:0.7",
+    "shots": 655360,
+    "proposed_failures": 28354,
+    "baseline_failures": 28314,
+    "paired_wins": 137,
+    "paired_losses": 177,
+    "absolute_reduction": -6.103515625e-05,
+    "relative_reduction": -0.001412728685455958,
+    "seed_bootstrap_ci": [
+      -0.0001068115234375,
+      -1.52587890625e-05
+    ],
+    "block_bootstrap_ci": [
+      -0.00012969970703125,
+      7.629394531250003e-06
+    ],
+    "seed_differences": [
+      7.62939453125e-06,
+      0.0,
+      -9.1552734375e-05,
+      -0.00011444091796875,
+      -0.0001068115234375
+    ]
+  },
+  {
+    "scenario": "abrupt",
+    "proposed": "change_window:0.005",
+    "baseline": "fixed",
+    "shots": 655360,
+    "proposed_failures": 28354,
+    "baseline_failures": 30139,
+    "paired_wins": 6248,
+    "paired_losses": 4463,
+    "absolute_reduction": 0.00272369384765625,
+    "relative_reduction": 0.059225588108430934,
+    "seed_bootstrap_ci": [
+      0.0026275634765625,
+      0.0028167724609375
+    ],
+    "block_bootstrap_ci": [
+      0.00224609375,
+      0.0031937026977539064
+    ],
+    "seed_differences": [
+      0.0025482177734375,
+      0.0028533935546875,
+      0.00264739990234375,
+      0.0027618408203125,
+      0.0028076171875
+    ]
+  },
+  {
+    "scenario": "abrupt",
+    "proposed": "change_window:0.005",
+    "baseline": "oracle",
+    "shots": 655360,
+    "proposed_failures": 28354,
+    "baseline_failures": 28169,
+    "paired_wins": 308,
+    "paired_losses": 493,
+    "absolute_reduction": -0.00028228759765625,
+    "relative_reduction": -0.006567503283751642,
+    "seed_bootstrap_ci": [
+      -0.00034637451171875,
+      -0.00021820068359375
+    ],
+    "block_bootstrap_ci": [
+      -0.00040740966796875,
+      -0.00017242431640625
+    ],
+    "seed_differences": [
+      -0.00017547607421875,
+      -0.0002288818359375,
+      -0.00034332275390625,
+      -0.0003814697265625,
+      -0.00028228759765625
+    ]
+  },
+  {
+    "scenario": "gradual",
+    "proposed": "change_window:0.005",
+    "baseline": "window:2",
+    "shots": 655360,
+    "proposed_failures": 11997,
+    "baseline_failures": 12014,
+    "paired_wins": 50,
+    "paired_losses": 33,
+    "absolute_reduction": 2.593994140625e-05,
+    "relative_reduction": 0.001415015814882637,
+    "seed_bootstrap_ci": [
+      4.57763671875e-06,
+      4.119873046875e-05
+    ],
+    "block_bootstrap_ci": [
+      -7.62939453125e-06,
+      6.40869140625e-05
+    ],
+    "seed_differences": [
+      3.0517578125e-05,
+      -1.52587890625e-05,
+      4.57763671875e-05,
+      3.0517578125e-05,
+      3.814697265625e-05
+    ]
+  },
+  {
+    "scenario": "gradual",
+    "proposed": "change_window:0.005",
+    "baseline": "ewma:0.7",
+    "shots": 655360,
+    "proposed_failures": 11997,
+    "baseline_failures": 12032,
+    "paired_wins": 144,
+    "paired_losses": 109,
+    "absolute_reduction": 5.340576171875e-05,
+    "relative_reduction": 0.002908909574468085,
+    "seed_bootstrap_ci": [
+      -6.103515625e-06,
+      0.00011749267578125
+    ],
+    "block_bootstrap_ci": [
+      -7.62939453125e-06,
+      0.0001220703125
+    ],
+    "seed_differences": [
+      1.52587890625e-05,
+      -3.0517578125e-05,
+      0.0001220703125,
+      0.000152587890625,
+      7.62939453125e-06
+    ]
+  },
+  {
+    "scenario": "gradual",
+    "proposed": "change_window:0.005",
+    "baseline": "fixed",
+    "shots": 655360,
+    "proposed_failures": 11997,
+    "baseline_failures": 13132,
+    "paired_wins": 2868,
+    "paired_losses": 1733,
+    "absolute_reduction": 0.00173187255859375,
+    "relative_reduction": 0.08643009442583004,
+    "seed_bootstrap_ci": [
+      0.001556396484375,
+      0.00190582275390625
+    ],
+    "block_bootstrap_ci": [
+      0.001373291015625,
+      0.002081298828125
+    ],
+    "seed_differences": [
+      0.00151824951171875,
+      0.0014495849609375,
+      0.00185394287109375,
+      0.00191497802734375,
+      0.001922607421875
+    ]
+  },
+  {
+    "scenario": "gradual",
+    "proposed": "change_window:0.005",
+    "baseline": "oracle",
+    "shots": 655360,
+    "proposed_failures": 11997,
+    "baseline_failures": 11578,
+    "paired_wins": 521,
+    "paired_losses": 940,
+    "absolute_reduction": -0.00063934326171875,
+    "relative_reduction": -0.03618932458110209,
+    "seed_bootstrap_ci": [
+      -0.00076751708984375,
+      -0.000518798828125
+    ],
+    "block_bootstrap_ci": [
+      -0.0008224487304687499,
+      -0.00046997070312499996
+    ],
+    "seed_differences": [
+      -0.0008697509765625,
+      -0.00070953369140625,
+      -0.000457763671875,
+      -0.000640869140625,
+      -0.000518798828125
+    ]
+  },
+  {
+    "scenario": "rapid",
+    "proposed": "change_window:0.005",
+    "baseline": "window:2",
+    "shots": 655360,
+    "proposed_failures": 29556,
+    "baseline_failures": 29209,
+    "paired_wins": 371,
+    "paired_losses": 718,
+    "absolute_reduction": -0.00052947998046875,
+    "relative_reduction": -0.01187990003081242,
+    "seed_bootstrap_ci": [
+      -0.00059051513671875,
+      -0.0004852294921875
+    ],
+    "block_bootstrap_ci": [
+      -0.00069427490234375,
+      -0.0003799057006835943
+    ],
+    "seed_differences": [
+      -0.0005035400390625,
+      -0.0005035400390625,
+      -0.00052642822265625,
+      -0.00064849853515625,
+      -0.00046539306640625
+    ]
+  },
+  {
+    "scenario": "rapid",
+    "proposed": "change_window:0.005",
+    "baseline": "ewma:0.7",
+    "shots": 655360,
+    "proposed_failures": 29556,
+    "baseline_failures": 28603,
+    "paired_wins": 865,
+    "paired_losses": 1818,
+    "absolute_reduction": -0.00145416259765625,
+    "relative_reduction": -0.033318183407334896,
+    "seed_bootstrap_ci": [
+      -0.0015869140625,
+      -0.0013214111328125
+    ],
+    "block_bootstrap_ci": [
+      -0.00170135498046875,
+      -0.0012206649780273438
+    ],
+    "seed_differences": [
+      -0.00165557861328125,
+      -0.001495361328125,
+      -0.00130462646484375,
+      -0.00156402587890625,
+      -0.001251220703125
+    ]
+  },
+  {
+    "scenario": "rapid",
+    "proposed": "change_window:0.005",
+    "baseline": "fixed",
+    "shots": 655360,
+    "proposed_failures": 29556,
+    "baseline_failures": 29692,
+    "paired_wins": 5654,
+    "paired_losses": 5518,
+    "absolute_reduction": 0.00020751953125,
+    "relative_reduction": 0.004580358345682338,
+    "seed_bootstrap_ci": [
+      4.57763671875e-05,
+      0.00046234130859375
+    ],
+    "block_bootstrap_ci": [
+      -0.00030063629150390615,
+      0.0007004165649414057
+    ],
+    "seed_differences": [
+      7.62939453125e-05,
+      0.00018310546875,
+      2.288818359375e-05,
+      5.340576171875e-05,
+      0.000701904296875
+    ]
+  },
+  {
+    "scenario": "rapid",
+    "proposed": "change_window:0.005",
+    "baseline": "oracle",
+    "shots": 655360,
+    "proposed_failures": 29556,
+    "baseline_failures": 27765,
+    "paired_wins": 1731,
+    "paired_losses": 3522,
+    "absolute_reduction": -0.00273284912109375,
+    "relative_reduction": -0.06450567260940032,
+    "seed_bootstrap_ci": [
+      -0.00288848876953125,
+      -0.0025360107421875
+    ],
+    "block_bootstrap_ci": [
+      -0.0030349731445312505,
+      -0.0024337768554687504
+    ],
+    "seed_differences": [
+      -0.00281524658203125,
+      -0.0029296875,
+      -0.00267791748046875,
+      -0.0028839111328125,
+      -0.00235748291015625
+    ]
+  },
+  {
+    "scenario": "off_bank",
+    "proposed": "change_window:0.005",
+    "baseline": "window:2",
+    "shots": 655360,
+    "proposed_failures": 56404,
+    "baseline_failures": 56396,
+    "paired_wins": 105,
+    "paired_losses": 113,
+    "absolute_reduction": -1.220703125e-05,
+    "relative_reduction": -0.0001418540322008653,
+    "seed_bootstrap_ci": [
+      -5.79833984375e-05,
+      1.8310546875e-05
+    ],
+    "block_bootstrap_ci": [
+      -6.103515624999999e-05,
+      3.35693359375e-05
+    ],
+    "seed_differences": [
+      0.0,
+      -9.918212890625e-05,
+      3.0517578125e-05,
+      0.0,
+      7.62939453125e-06
+    ]
+  },
+  {
+    "scenario": "off_bank",
+    "proposed": "change_window:0.005",
+    "baseline": "ewma:0.7",
+    "shots": 655360,
+    "proposed_failures": 56404,
+    "baseline_failures": 56384,
+    "paired_wins": 283,
+    "paired_losses": 303,
+    "absolute_reduction": -3.0517578125e-05,
+    "relative_reduction": -0.0003547105561861521,
+    "seed_bootstrap_ci": [
+      -6.40869140625e-05,
+      0.0
+    ],
+    "block_bootstrap_ci": [
+      -0.00010833740234375002,
+      4.730224609375e-05
+    ],
+    "seed_differences": [
+      -6.103515625e-05,
+      -8.392333984375e-05,
+      -1.52587890625e-05,
+      -7.62939453125e-06,
+      1.52587890625e-05
+    ]
+  },
+  {
+    "scenario": "off_bank",
+    "proposed": "change_window:0.005",
+    "baseline": "fixed",
+    "shots": 655360,
+    "proposed_failures": 56404,
+    "baseline_failures": 53855,
+    "paired_wins": 6077,
+    "paired_losses": 8626,
+    "absolute_reduction": -0.00388946533203125,
+    "relative_reduction": -0.047330795654999536,
+    "seed_bootstrap_ci": [
+      -0.004095458984375,
+      -0.00370941162109375
+    ],
+    "block_bootstrap_ci": [
+      -0.004275512695312501,
+      -0.00352325439453125
+    ],
+    "seed_differences": [
+      -0.0037078857421875,
+      -0.0036468505859375,
+      -0.00383758544921875,
+      -0.0042572021484375,
+      -0.003997802734375
+    ]
+  },
+  {
+    "scenario": "off_bank",
+    "proposed": "change_window:0.005",
+    "baseline": "oracle",
+    "shots": 655360,
+    "proposed_failures": 56404,
+    "baseline_failures": 53931,
+    "paired_wins": 7452,
+    "paired_losses": 9925,
+    "absolute_reduction": -0.00377349853515625,
+    "relative_reduction": -0.045854888654020876,
+    "seed_bootstrap_ci": [
+      -0.0042927169799804685,
+      -0.003387451171875
+    ],
+    "block_bootstrap_ci": [
+      -0.004176330566406249,
+      -0.00337677001953125
+    ],
+    "seed_differences": [
+      -0.0035247802734375,
+      -0.00322723388671875,
+      -0.00373077392578125,
+      -0.0047760009765625,
+      -0.00360870361328125
+    ]
+  }
+]

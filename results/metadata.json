@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-08",
+  "quick": false,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "stim": "1.16.0",
+    "pymatching": "2.4.0",
+    "qiskit": "2.5.2",
+    "qiskit-aer": "0.17.2"
+  },
+  "hashes": {
+    "decode.py": "5549fc606a350eb96f710f4e05397660165c5028482f0da45fcbb3baac052d1c",
+    "drift.py": "776f88084baa8a41f786f721f8fa82f8371ec19f13a20da33956f0df044646f2",
+    "qiskit_ancilla.py": "ebc46665601eb168747815bf11c0ea9965e574622b981056bbad692ddb4489a5",
+    "run_study.py": "1896d0031420340c55d1c24671365674502289780155b76f8f77535d8e85897c",
+    "test_drift.py": "58b9a2fe73c32b865e80e04da116f7dedc4f905ead1274f5756de32a69cda2b8"
+  },
+  "protocol_sha256": "8e146686bde3724e1612b6c224800fd8639d152b63bef9092ac82c7a3c916727",
+  "batches": 128,
+  "shots_per_batch": 256,
+  "validation_seeds": [
+    101,
+    202
+  ],
+  "test_seeds": [
+    1001,
+    2002,
+    3003,
+    4004,
+    5005
+  ],
+  "profiles": {
+    "balanced": [
+      0.003,
+      0.003,
+      0.003,
+      0.003
+    ],
+    "readout": [
+      0.003,
+      0.003,
+      0.04,
+      0.003
+    ],
+    "data": [
+      0.003,
+      0.03,
+      0.003,
+      0.003
+    ],
+    "gates": [
+      0.015,
+      0.003,
+      0.003,
+      0.003
+    ]
+  }
+}

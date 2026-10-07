@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "metric_rows_checked": 500,
+  "paired_comparisons_checked": 20,
+  "regenerated_batches": 40,
+  "protocol_hash_verified": true,
+  "source_hashes_verified": true,
+  "validation_only_selection": true
+}

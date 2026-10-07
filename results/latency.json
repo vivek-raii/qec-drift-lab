@@ -1,0 +1,165 @@
+{
+  "scope": "CPU batch throughput, not per-shot real-time latency. Calibration and sampling excluded. Five warmed repetitions. One selected graph per batch.",
+  "rows": [
+    {
+      "distance": 3,
+      "basis": "x",
+      "decoder": "fixed",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 1.5608245846898683,
+      "median_decode_us_per_shot": 1.555621339299762,
+      "median_update_us_per_batch": 0.42968770230800146
+    },
+    {
+      "distance": 3,
+      "basis": "x",
+      "decoder": "window:2",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 2.5656555173725337,
+      "median_decode_us_per_shot": 2.159072873375578,
+      "median_update_us_per_batch": 102.13906296030473
+    },
+    {
+      "distance": 3,
+      "basis": "x",
+      "decoder": "ewma:0.7",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 1.5561767581218078,
+      "median_decode_us_per_shot": 1.2866088874297077,
+      "median_update_us_per_batch": 68.27265656283998
+    },
+    {
+      "distance": 3,
+      "basis": "x",
+      "decoder": "change_window:0.005",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 1.6807922365025263,
+      "median_decode_us_per_shot": 1.2733245857710074,
+      "median_update_us_per_batch": 103.8546877225599
+    },
+    {
+      "distance": 3,
+      "basis": "z",
+      "decoder": "fixed",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 1.1646850586188862,
+      "median_decode_us_per_shot": 1.1607757572917876,
+      "median_update_us_per_batch": 0.3382820068509318
+    },
+    {
+      "distance": 3,
+      "basis": "z",
+      "decoder": "window:2",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 1.4954040525871903,
+      "median_decode_us_per_shot": 1.2562927262926848,
+      "median_update_us_per_batch": 61.710155932814814
+    },
+    {
+      "distance": 3,
+      "basis": "z",
+      "decoder": "ewma:0.7",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 1.4326416013510368,
+      "median_decode_us_per_shot": 1.1622192377380713,
+      "median_update_us_per_batch": 68.38515605522844
+    },
+    {
+      "distance": 3,
+      "basis": "z",
+      "decoder": "change_window:0.005",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 1.6615203857206495,
+      "median_decode_us_per_shot": 1.2461151137621584,
+      "median_update_us_per_batch": 105.47109343406191
+    },
+    {
+      "distance": 5,
+      "basis": "x",
+      "decoder": "fixed",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 9.747628784140261,
+      "median_decode_us_per_shot": 9.741882324831863,
+      "median_update_us_per_batch": 0.4882814437223715
+    },
+    {
+      "distance": 5,
+      "basis": "x",
+      "decoder": "window:2",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 13.252960204823694,
+      "median_decode_us_per_shot": 12.586010743831366,
+      "median_update_us_per_batch": 153.96250034882542
+    },
+    {
+      "distance": 5,
+      "basis": "x",
+      "decoder": "ewma:0.7",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 14.424679565472331,
+      "median_decode_us_per_shot": 13.659933471021901,
+      "median_update_us_per_batch": 194.78125034311233
+    },
+    {
+      "distance": 5,
+      "basis": "x",
+      "decoder": "change_window:0.005",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 10.839892578218269,
+      "median_decode_us_per_shot": 10.179547120348076,
+      "median_update_us_per_batch": 167.8406246128361
+    },
+    {
+      "distance": 5,
+      "basis": "z",
+      "decoder": "fixed",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 9.629095459207093,
+      "median_decode_us_per_shot": 9.62032470530616,
+      "median_update_us_per_batch": 0.725781546861981
+    },
+    {
+      "distance": 5,
+      "basis": "z",
+      "decoder": "window:2",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 13.593472290018838,
+      "median_decode_us_per_shot": 12.977386473878028,
+      "median_update_us_per_batch": 155.78906197788456
+    },
+    {
+      "distance": 5,
+      "basis": "z",
+      "decoder": "ewma:0.7",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 10.675537109428035,
+      "median_decode_us_per_shot": 10.11260680838788,
+      "median_update_us_per_batch": 142.95078142367856
+    },
+    {
+      "distance": 5,
+      "basis": "z",
+      "decoder": "change_window:0.005",
+      "batch_size": 256,
+      "batches": 128,
+      "median_online_us_per_shot": 10.641339111217007,
+      "median_decode_us_per_shot": 9.982281497844525,
+      "median_update_us_per_batch": 167.42343632358825
+    }
+  ]
+}
